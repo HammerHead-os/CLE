@@ -1,0 +1,16 @@
+.stepLabel {
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.quizBlock {
+  max-width: 640px;
+}
+
+.after {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-top: 1.15rem;
+}

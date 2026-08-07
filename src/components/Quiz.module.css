@@ -1,0 +1,89 @@
+.wrap {
+  background: var(--surface-2);
+  color: var(--ink);
+  border-radius: var(--radius);
+  padding: 1.35rem;
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+
+.meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: baseline;
+  margin-bottom: 0.9rem;
+}
+
+.title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+}
+
+.progress {
+  color: var(--ink-soft);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.tip {
+  margin: 0 0 0.65rem;
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+}
+
+.prompt {
+  font-size: 1.08rem;
+  margin: 0 0 0.35rem;
+  line-height: 1.45;
+}
+
+.roma {
+  margin: 0 0 1.1rem;
+  font-size: 0.98rem;
+  color: var(--jyutping);
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.options {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.option {
+  text-align: left;
+  border: 1.5px solid var(--line);
+  background: var(--surface);
+  border-radius: 8px;
+  padding: 0.85rem 1rem;
+  font-size: 0.98rem;
+  color: var(--ink);
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.option:hover:not(:disabled) {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.correct {
+  background: var(--ok-bg) !important;
+  border-color: var(--ok) !important;
+}
+
+.wrong {
+  background: var(--bad-bg) !important;
+  border-color: var(--bad) !important;
+}
+
+.result {
+  font-size: 1.25rem;
+  margin: 0.5rem 0;
+}
+
+.hint {
+  color: var(--ink-soft);
+  margin: 0;
+}

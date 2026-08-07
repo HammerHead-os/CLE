@@ -1,0 +1,142 @@
+.wrap {
+  color: var(--ink);
+}
+
+.header h1 {
+  font-family: var(--font-display);
+  font-size: clamp(1.7rem, 3.5vw, 2.2rem);
+  margin: 0.15rem 0;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.72rem;
+  color: var(--accent);
+  margin: 0;
+  font-weight: 700;
+}
+
+.by {
+  margin: 0;
+  color: var(--ink-soft);
+}
+
+.sub {
+  color: var(--ink-soft);
+  margin: 0.65rem 0 1.1rem;
+}
+
+.paper {
+  background: var(--surface-2);
+  color: var(--ink);
+  border-radius: var(--radius);
+  padding: 1.5rem 1.35rem;
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+
+.newspaper {
+  border-left: 4px solid var(--ink);
+  font-family: var(--font-cjk);
+}
+
+.paragraph {
+  margin: 0;
+  font-family: var(--font-cjk);
+  font-size: clamp(1.15rem, 2.4vw, 1.35rem);
+  line-height: 1.95;
+}
+
+.word {
+  display: inline;
+  border: none;
+  background: var(--highlight);
+  color: inherit;
+  font: inherit;
+  padding: 0 2px;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.word:hover,
+.wordActive {
+  background: var(--highlight-pulse);
+  animation: highlightPulse 1.6s ease infinite;
+}
+
+.glossary {
+  min-height: 5rem;
+  margin-top: 0.9rem;
+}
+
+.glossCard {
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 0.95rem 1.05rem;
+}
+
+.chars {
+  font-family: var(--font-cjk);
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.jyutping {
+  color: var(--jyutping);
+  font-weight: 600;
+  margin-top: 0.15rem;
+}
+
+.meaning {
+  color: var(--ink-soft);
+  margin-top: 0.3rem;
+}
+
+.hint {
+  color: var(--ink-soft);
+  margin: 0;
+}
+
+.listenBar {
+  margin: 0 0 0.85rem;
+}
+
+.hear {
+  margin-top: 0.75rem;
+  border: none;
+  background: transparent;
+  color: var(--accent);
+  font-weight: 600;
+  padding: 0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.vocabRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 0.7rem;
+}
+
+.chip {
+  border: 1px solid var(--line);
+  background: var(--surface-2);
+  color: var(--ink);
+  border-radius: 6px;
+  padding: 0.3rem 0.7rem;
+  font-family: var(--font-cjk);
+}
+
+.chipOn {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.actions {
+  margin-top: 1.35rem;
+}
