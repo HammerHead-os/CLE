@@ -1,9 +1,10 @@
-import { Link } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
 import { averageScore, clearProgress, loadProgress } from '../lib/storage'
 import { levelLabel } from '../lib/level'
 import styles from './Results.module.css'
 
 export function Results() {
+  const navigate = useNavigate()
   const progress = loadProgress()
   const avg = averageScore(progress.attempts)
 
@@ -79,7 +80,7 @@ export function Results() {
             className="btn btn-secondary"
             onClick={() => {
               clearProgress()
-              window.location.href = '/'
+              navigate('/')
             }}
           >
             Reset all progress
