@@ -7,7 +7,7 @@ import { Results } from './pages/Results'
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/CLE">
       <Routes>
         <Route path="/" element={<HomeDiagnostic />} />
         <Route path="/browse" element={<Browse />} />

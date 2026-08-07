@@ -2,12 +2,11 @@
 
 Learn Cantonese through media — local video clips and novel excerpts.
 
-## Run
+## GitHub Pages
 
-```bash
-npm install
-npm run dev
-```
+Live site: **https://hammerhead-os.github.io/CLE/**
+
+Pushes to `main` deploy automatically via GitHub Actions.
 
 ## Flow
 
